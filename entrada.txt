@@ -1,0 +1,21 @@
+if case contador int while /*teste*/ +
+_cont Flag contador
+34 -14 77.99 1111
+/*marianaEaNNaBheatryz**/
+char double float int void
+if else case
+for while do
++ - * / < > = != == 
+return
+{ }
+( )
+. 75. mariAnna_ __ _ _g a 1a a1 ! 55..1 55 0 1.2 -12.5 VOID /*
+/**/
+float
+int aaaa ( ) { char bbb if 1 return true }
+int main ( ) {
+    int num1 = 2
+    resultado = num1 + 2
+    return 0
+}
+ 
